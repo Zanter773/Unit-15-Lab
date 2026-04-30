@@ -4,3 +4,4 @@ Nathan Brooks
 Plotting Cubic Numbers 
 """
 
+import matplotlib.pyplot as plt
