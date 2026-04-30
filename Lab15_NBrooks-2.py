@@ -24,8 +24,28 @@ def first_five_cubes():
 
     plt.show()
 
+def first_fivethousand_cubes():
+    """Creates a graph for the first five thousand cubes."""
+    input = list(range(1,5001))
+    output = []
+
+    for item in input:
+        output.append(item ** 3)
+
+    fig, ax = plt.subplots()
+    ax.plot(input, output)
+
+    # Indicates the title as well as the x and y axis labels
+    ax.set_title("First 5000 Cubes", fontsize = 24)
+    ax.set_xlabel("Value", fontsize = 14)
+    ax.set_ylabel("Cube of Value", fontsize=14)
 
 
+    # Sets how big the graph will be.
+    ax.axis([1, 5000, 0, 130_000_000_000])   
 
-first_five_cubes()
+    plt.show()
+
+
+first_fivethousand_cubes()
 
