@@ -22,7 +22,7 @@ def first_five_cubes():
     # Sets how big the graph will be.   
     ax.axis([1, 5, 0, 130])
 
-    plt.show()
+    plt.savefig('cubes_5.png', bbox_inches = 'tight')
 
 def first_fivethousand_cubes():
     """Creates a graph for the first five thousand cubes."""
@@ -44,8 +44,9 @@ def first_fivethousand_cubes():
     # Sets how big the graph will be.
     ax.axis([1, 5000, 0, 130_000_000_000])   
 
-    plt.show()
+    plt.savefig('cubes_5000.png', bbox_inches = 'tight')
 
 
+first_five_cubes()
 first_fivethousand_cubes()
 
